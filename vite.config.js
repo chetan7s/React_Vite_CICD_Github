@@ -8,6 +8,7 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  base: "/React_Vite_CICD_Github/",
   server:{
     open: true,
     port: 3001,
