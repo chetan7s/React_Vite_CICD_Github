@@ -115,6 +115,19 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
+    
+  <div className="project-card">
+  <h3>URL-Shortener</h3>
+  <p>URL Shortener Project with FastAPI, similar to services like Bitly.</p>
+  <a
+    href="https://github.com/chetan7s/URL-Shortener"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Code on GitHub
+  </a>
+  </div>
+
     </>
   )
 }
