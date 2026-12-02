@@ -182,3 +182,11 @@
     border-right-color: var(--border);
   }
 }
+.resume-container {
+  text-align: left;
+}
+
+.resume-section {
+  margin-top: 32px;
+}
+
