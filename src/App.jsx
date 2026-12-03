@@ -78,7 +78,7 @@ function App() {
             <h3>
               URL Shortener <span className="tech-stack">| Python, FastAPI, SQL, Pydantic</span>
               <span className="project-links">
-                {' '}| <a href="https://url-shortener-sdco.onrender.com/docs" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                {' '}| <a href="https://url-shortener-sdco.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
                 {' '}| <a href="https://github.com/chetan7s/URL-Shortener" target="_blank" rel="noopener noreferrer">GitHub</a>
               </span>
             </h3>
